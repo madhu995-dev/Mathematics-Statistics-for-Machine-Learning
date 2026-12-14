@@ -1,0 +1,8 @@
+test_constant_vector_correlation_is_undefined (test_statistics.StatisticsTests.test_constant_vector_correlation_is_undefined) ... ok
+test_gradient_descent_reduces_loss (test_statistics.StatisticsTests.test_gradient_descent_reduces_loss) ... ok
+test_mean_and_median (test_statistics.StatisticsTests.test_mean_and_median) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.006s
+
+OK

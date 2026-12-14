@@ -1,0 +1,42 @@
+{
+  "study_hours": {
+    "mean": 2.8125,
+    "median": 2.75,
+    "population_variance": 1.55859375,
+    "sample_variance": 1.78125,
+    "population_std_dev": 1.248436522214886,
+    "sample_std_dev": 1.334634781503914
+  },
+  "quiz_marks": {
+    "mean": 64.75,
+    "median": 65.0,
+    "population_variance": 225.1875,
+    "sample_variance": 257.35714285714283,
+    "population_std_dev": 15.006248698458919,
+    "sample_std_dev": 16.04235465438733
+  },
+  "dot_product": 1606.0,
+  "sample_covariance": 21.303571428571427,
+  "pearson_correlation": 0.9949972141058697,
+  "gradient_descent_final_mse": {
+    "0.01": 2.2474937343358374,
+    "0.1": 2.2474937343358414
+  },
+  "outlier_study_hours": {
+    "mean": 5.3125,
+    "median": 2.75,
+    "population_variance": 56.24609375,
+    "sample_variance": 64.28125,
+    "population_std_dev": 7.499739578812053,
+    "sample_std_dev": 8.017558855412288
+  },
+  "constant_vector": {
+    "mean": 5.0,
+    "median": 5.0,
+    "population_variance": 0.0,
+    "sample_variance": 0.0,
+    "population_std_dev": 0.0,
+    "sample_std_dev": 0.0
+  },
+  "constant_vector_correlation": null
+}
